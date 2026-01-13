@@ -1,0 +1,7 @@
+{
+  "name": "B-S32 Store",
+  "description": "Uma loja de moda premium para homens e mulheres, com consultoria de estilo impulsionada por IA (Gemini).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
